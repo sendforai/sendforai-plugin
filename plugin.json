@@ -32,5 +32,6 @@
         "termsOfServiceURL": "https://sendforai.com/terms"
       }
     }
-  }
+  },
+  "repository": "https://github.com/sendforai/sendforai-plugin"
 }

@@ -17,5 +17,6 @@
     "amazon ses",
     "mcp",
     "agents"
-  ]
+  ],
+  "repository": "https://github.com/sendforai/sendforai-plugin"
 }
