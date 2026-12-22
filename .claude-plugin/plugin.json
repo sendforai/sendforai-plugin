@@ -1,0 +1,21 @@
+{
+  "name": "sendforai",
+  "version": "0.1.3",
+  "description": "Transactional and broadcast email at cost, set up by your agent: no API key, no human until it emails the outside world. Adds the SendForAI skill and the local SendForAI MCP server.",
+  "author": {
+    "name": "SendForAI",
+    "email": "hello@sendforai.com",
+    "url": "https://sendforai.com"
+  },
+  "homepage": "https://sendforai.com/agents",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "transactional email",
+    "newsletter",
+    "broadcast",
+    "amazon ses",
+    "mcp",
+    "agents"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sendforai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sendforai/mcp"
+      ]
+    }
+  }
+}

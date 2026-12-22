@@ -1,0 +1,20 @@
+{
+  "name": "sendforai",
+  "owner": {
+    "name": "SendForAI",
+    "email": "hello@sendforai.com",
+    "url": "https://sendforai.com"
+  },
+  "metadata": {
+    "description": "Email for AI agents, at cost: transactional and broadcast sending your agent can set up by itself."
+  },
+  "plugins": [
+    {
+      "name": "sendforai",
+      "description": "Transactional and broadcast email at cost, set up by your agent: no API key, no human until it emails the outside world. Adds the SendForAI skill and the local SendForAI MCP server.",
+      "homepage": "https://sendforai.com/agents",
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
